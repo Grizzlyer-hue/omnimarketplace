@@ -6,7 +6,7 @@ const fs = require("fs");
 const src = "file://" + path.resolve(__dirname, "src/banner.html");
 const out = path.resolve(__dirname, "out");
 fs.mkdirSync(out, { recursive: true });
-const sizes = { wide: [1920, 1080, "whatsapp-business-banner-1920x1080"], square: [1080, 1080, "whatsapp-business-banner-1080x1080"] };
+const sizes = { wide: [1920, 1080, "whatsapp-business-banner-v2-1920x1080"], square: [1080, 1080, "whatsapp-business-banner-v2-1080x1080"] };
 (async () => {
   const b = await chromium.launch();
   for (const [v, [w, h, name]] of Object.entries(sizes)) {
