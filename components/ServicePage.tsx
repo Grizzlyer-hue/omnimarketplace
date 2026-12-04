@@ -37,6 +37,18 @@ function schemaFor(d: ServicePageData) {
   };
 }
 
+function H1Text({ text, accent }: { text: string; accent?: string }) {
+  const i = accent ? text.indexOf(accent) : -1;
+  if (!accent || i < 0) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, i)}
+      <span className="text-gold">{accent}</span>
+      {text.slice(i + accent.length)}
+    </>
+  );
+}
+
 export default function ServicePage({ data }: { data: ServicePageData }) {
   const others = (Object.keys(SERVICE_PAGES) as ServiceId[]).filter(
     (id) => id !== data.serviceId,
@@ -61,7 +73,7 @@ export default function ServicePage({ data }: { data: ServicePageData }) {
               {data.badge}
             </p>
             <h1 className="max-w-3xl font-display text-[2.1rem] font-extrabold leading-[1.1] !text-white sm:text-5xl">
-              {data.h1}
+              <H1Text text={data.h1} accent={data.h1Accent} />
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/85">{data.intro}</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">

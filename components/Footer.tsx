@@ -25,6 +25,7 @@ export default function Footer() {
           <a href={WA_GENERIC} target="_blank" rel="noopener noreferrer" className="font-semibold text-white hover:underline">
             WhatsApp {SITE.phoneDisplay}
           </a>
+          {SITE.cnpj && <p className="mt-1">CNPJ {SITE.cnpj}</p>}
           <p className="mt-1">© {new Date().getFullYear()} {SITE.name}. Todos os direitos reservados.</p>
         </div>
       </div>

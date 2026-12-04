@@ -9,6 +9,7 @@ export type ServicePageData = {
   schemaName: string;
   badge: string;
   h1: string;
+  h1Accent?: string; // trecho do H1 destacado em amarelo
   intro: string;
   deliverables: string[];
   sections: { h2: string; paragraphs: string[] }[];
@@ -25,7 +26,8 @@ export const SERVICE_PAGES: Record<ServiceId, ServicePageData> = {
       "Criação, verificação e otimização do perfil no Google Meu Negócio: categorias, fotos, catálogo e SEO local para aparecer no Maps. Diagnóstico gratuito.",
     schemaName: "Criação e otimização do Google Meu Negócio e SEO Local",
     badge: "Google Meu Negócio & SEO Local",
-    h1: "Criação e otimização do Google Meu Negócio para sua empresa aparecer no Maps",
+    h1: "Sua empresa no topo do Google Maps e com site rápido.",
+    h1Accent: "Google Maps",
     intro:
       "O Google Meu Negócio, hoje também chamado de Perfil da Empresa no Google, é o cartão que aparece quando alguém busca o seu tipo de serviço na região. Criamos ou reivindicamos o perfil, conduzimos a verificação oficial e deixamos tudo preenchido do jeito que o Google e o cliente esperam.",
     deliverables: [

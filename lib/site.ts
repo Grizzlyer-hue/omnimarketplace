@@ -8,6 +8,8 @@ export const SITE = {
   tagline: "Webservices",
   domain: "omnimarketplace.net",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://omnimarketplace.net",
+  // CNPJ exibido no rodapé (oculto se vazio).
+  cnpj: "36.462.238/0001-86" as string,
   phoneDisplay: "+55 (24) 92000-4665",
   phoneE164: `+${WHATSAPP_NUMBER}`,
   whatsappNumber: WHATSAPP_NUMBER,
